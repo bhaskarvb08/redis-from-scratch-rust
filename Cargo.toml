@@ -1,0 +1,13 @@
+[package]
+name = "redis_from_scratch_rust"
+version = "0.1.0"
+edition = "2024"
+default-run = "redis_from_scratch_rust"
+
+[dependencies]
+libc = "0.2.192"
+socket2 = "0.6.7"
+
+[[bin]]
+name = "client"
+path = "src/client.rs"
